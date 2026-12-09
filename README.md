@@ -1,60 +1,18 @@
-<div align="center">
-<img width="65%" src="https://github.com/aryansanganti/aryansanganti/blob/main/banner2.png" alt="header-img" />
-</div>
+# Aryan Sanganti
 
+**Full-stack engineer · Backend systems and applied AI**
 
-<br>
+I build web products around data, APIs, and AI workflows. Recent work includes Jira and GitHub integrations, a voice interface for project data, and restaurant reporting.
 
-## 👨‍💻 About Me  
-- 💻 Passionate **Full-Stack Developer** specializing in the **MERN Stack**
-- ⚙️ Experienced in **DevOps & Cloud Engineering** with Docker, Kubernetes, CI/CD & AWS
-- 🚀 Love building scalable, production-ready applications with real-world impact
-- 🧠 Strong foundation in **Data Structures & Algorithms**, constantly sharpening problem-solving skills
-- 👨‍💻 Currently designing advanced platforms & automation solutions for developers and enterprises
-- 🧪 Hands-on with **AI/ML integrations**, building intelligent systems & smart applications
-- 🌟 Driven by innovation, teamwork, and a mindset to build things that truly matter
+[Portfolio](https://aryansanganti.dev/) · [LinkedIn](https://www.linkedin.com/in/aryansanganti/)
 
-</div>
+## Selected work
 
----
-</div>
+- **[Workforce Intelligence](https://github.com/aryansanganti/Datathon-2026)** — A team prototype for engineering planning. I worked on [Jira and GitHub data ingestion](https://github.com/aryansanganti/Datathon-2026/commit/31b293b77f5c0e19587a770e5f19aa2e136dc0b1) and the [voice interface](https://github.com/aryansanganti/Datathon-2026/commit/0ec59d62b9d8fb63aa4210b05cd300abbc0dbf60).
+- **[TapOut](https://devfolio.co/projects/tapout-e1d4)** — An NFC crypto payment prototype. Our team won the HeyElsa track and an ENS pool prize at ETHMumbai 2026.
 
-### 🌐 Full Stack Development
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vite,redux,threejs,tailwindcss,materialui,nodejs,expressjs,fastapi,npm,vercel,netlify,postgresql,mongodb,mysql,supabase,redis,flask,git,github,vscode,figma&theme=dark&perline=12" />
-</p>
+## Contributions
 
----
-
-### ⚙️ DevOps / Cloud
-<p align="center">
-  
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,cloudflare,githubactions,linux,bash,terraform,ansible,postgresql,mysql,redis,git,python&theme=dark&perline=12" />
-</p>
-
-
-
-
-Feel free to reach out, collaborate, or just say hi!
-
-
-<div align="center">
-
-## 💬 Let's Connect
-
-<a href="https://aryan-sanganti.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/aryansanganti">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://x.com/AryanSanganti">
-  <img src="https://img.shields.io/badge/Twitter / X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="https://medium.com/@aryan.sanganti">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
-</a>
-
-</div>
-
-
+- **[SynthAI](https://github.com/ritwikmohanty/SynthAI/pull/1)** — Added task allocation logic, Jira integration, and tests in a merged PR.
+- **[MyEZZ](https://github.com/myezzsolution/MyEzz_Restaurants/pull/10)** — Contributed the restaurant reporting page through a merged PR.
+- **[OpenRefine](https://github.com/OpenRefine/openrefine.org/pull/646)** — Clarified the support policy for the internal client–server protocol in a merged documentation PR.
